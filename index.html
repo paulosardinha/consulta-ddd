@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consulta DDD</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+    <header class="card__header">
+      <span class="card__icon">📞</span>
+      <h1>Consulta DDD</h1>
+      <p class="card__subtitle">Digite um DDD e veja o estado e as cidades atendidas.</p>
+    </header>
+
+    <form id="form" class="search" autocomplete="off">
+      <input
+        type="text"
+        id="ddd"
+        class="search__input"
+        placeholder="Ex: 11"
+        inputmode="numeric"
+        maxlength="2"
+        aria-label="DDD"
+      >
+      <button type="submit" id="btn" class="search__button">Buscar</button>
+    </form>
+
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+
+    <section id="result" class="result" hidden>
+      <div class="result__row"><span>Estado</span><strong id="r-estado">—</strong></div>
+      <div class="result__row"><span>Cidades</span><strong id="r-total">—</strong></div>
+      <ul id="r-cidades" class="result__list"></ul>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    Desenvolvido por <a href="https://github.com/paulosardinha" target="_blank" rel="noopener">Paulo Sardinha</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
